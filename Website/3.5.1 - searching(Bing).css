@@ -1,0 +1,57 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+.mainContainer{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(252, 61, 236, 0.8), rgba(0, 149, 255, 0.8));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+.searchBar{
+    width:100%;
+    max-width:700px;
+    background: rgba(255,255,255,0.5);
+    display: flex;
+    align-items: center;
+    border-radius: 40px;
+    height: 80px;
+    padding-right: 20px;
+}
+.searchBar input{
+    border: 0;
+    outline: none;
+    background: transparent;
+    font-size:2rem;
+    padding: 0px 30px;
+    flex: 1;
+}
+::placeholder{
+    color: black;
+}
+.searchBar button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.searchBar button img{
+    width: 50px;
+    height: 50px;
+    display: block;
+}
+.logo {
+    width: 200px;
+    max-width: 60%;
+    height: auto;
+    display: block;
+}
+/* <!-- DEVELOPER: Cornell Blackwell, IS117-003, Fall 2026 -> */

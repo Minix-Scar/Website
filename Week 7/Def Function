@@ -1,0 +1,40 @@
+#Lets Find the Square of a number
+#def square_of_number(x):
+   # result = x ** 2
+   # return result 
+
+#At first It wont show no matter the return or print statement, so make a function call, to execute a body of a function 
+#X here is a parameter meaning its expandable for the below step
+#square_of_number(2)
+#Wont get printed result purely on this either
+
+#print(square_of_number(2))
+#This is how to print result
+#The 2 down here is the print argument
+
+#Example1
+
+#Write a function to find out area of a circle, Consider radius = userInput
+##import math 
+#MUST BE WRITTEN FOR MATH OPERATIONS
+#Radius = int(input("Enter Radius: "))
+
+#def area(r):
+    #result = math.pi * r ** 2
+   # print(f"area of a circle is {result}")
+   # return result
+
+#print(area(radius))
+
+
+lst = [10, 21, 43, 2]
+
+def oddCOunt(nums):
+    count = 0
+    for i in nums:
+        if i % 2 == 1:
+            count += 1
+    return count
+
+print(f"Original list: {lst}")
+print("Totoal Number of:" oddCount(lst))

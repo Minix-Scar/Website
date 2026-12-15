@@ -1,0 +1,90 @@
+:root{
+    --pink: #37c0ff;
+}
+
+* {
+    font-family: Poppins, Verdana, sans-serif;
+}
+
+body{
+    padding-top: 7rem;
+}
+
+.navbar-brand{
+    font-size: 2.2rem;
+    font-weight: 500;
+}
+
+.navbar .nav-link{
+    font-size: 1.15rem;
+}
+
+.navbar .nav-link:hover,
+.navbar .dropdown-item:hover{
+    color: var(--pink);
+}
+
+.btn{
+    display: inline-block;
+    padding: .9rem 3.5rem;
+    font-size: 1.7rem;
+    background: var(--pink);
+    color: #000000;
+    border-radius: .5rem;
+}
+
+.btn:hover{
+    background: var(--pink);
+    color: #000000;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem 9%;
+    background: url(IMAGES/RibbonBG.avif) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.home .content{
+    max-width: 60rem;
+}
+
+.home .content h3{
+    font-size: 4.5rem;
+    color: #11ffc4;
+}
+
+.home .content span{
+    display: block;
+    font-size: 2.5rem;
+    color: var(--pink);
+    padding: 1rem 0;
+}
+
+.home .content p{
+    font-size: 1.3rem;
+    color: #f9f9f9;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.engine-img{
+    height: 180px;
+    object-fit: contain;
+    padding: 1.5rem;
+}
+
+#offer .btn{
+    font-size: 1.1rem;
+    padding: .5rem 2rem;
+}
+
+@media (max-width: 576px){
+    .home{ padding: 2rem 5%; }
+    .home .content h3{ font-size: 3rem; }
+    .home .content span{ font-size: 1.8rem; }
+}
+/* <!-- DEVELOPER: Cornell Blackwell, IS117-003, Fall 2026 -> */

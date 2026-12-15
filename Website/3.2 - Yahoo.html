@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swan-Li Search</title>
+    <link href="bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="3.5.2 - searching(Yahoo).css">
+    <link rel="stylesheet" href="3.5.2.1 - backbutton.css">
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-xl bg-white shadow-sm fixed-top">
+    <div class="container-fluid px-4">
+        <a class="navbar-brand" href="01%20-%20index.html">Swan Li San Browser<span class="text-info">.</span></a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="01%20-%20index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="2%20-%20about.html"" target="_blank" rel="noopener">About Page</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Search Bars</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="3%20-%20Google.html">Google</a></li>
+                        <li><a class="dropdown-item" href="3.1%20-%20Bing.html">Bing</a></li>
+                        <li><a class="dropdown-item" href="3.2%20-%20Yahoo.html">Yahoo</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="5%20-%20comingsoon.html">Coming Soon</a></li>
+                <li class="nav-item"><a class="nav-link" href="4%20-%20contact.html">Contact Page</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<a href="01%20-%20index.html" class="back-btn">← Home</a>
+    <div class="mainContainer">
+        <img src="IMAGES/Official Swan Logo.png" alt="Swan-Li logo" class="logo">
+        <form action="https://search.yahoo.com/search" method="get" class="searchBar">
+            <input type="text" id="searchInput" placeholder="Search for Anything!" name="q">
+            <button type="submit"><img src="IMAGES/Icon.webp" alt="Search"></button>
+        </form>
+    </div>
+    <script src="bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<!-- DEVELOPER: Cornell Blackwell, IS117-003, Fall 2026 ->

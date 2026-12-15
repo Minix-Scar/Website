@@ -1,0 +1,45 @@
+* {
+    font-family: Poppins, Verdana, sans-serif;
+}
+
+body {
+    padding-top: 7rem;
+    background: linear-gradient(135deg, #e0f7fa, #fff0f6);
+    min-height: 100vh;
+}
+
+.navbar-brand {
+    font-size: 2.2rem;
+    font-weight: 500;
+}
+
+.navbar .nav-link {
+    font-size: 1.15rem;
+}
+
+.navbar .nav-link:hover,
+.navbar .dropdown-item:hover {
+    color: #37c0ff;
+}
+
+h1 {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    color: #116cff;
+}
+
+.soon-img {
+    height: 180px;
+    object-fit: contain;
+    padding: 1.5rem;
+}
+
+.more-card {
+    border: 2px dashed #37c0ff;
+}
+
+.more-plus {
+    font-size: 5rem;
+    line-height: 1;
+    color: #37c0ff;
+}
+/* <!-- DEVELOPER: Cornell Blackwell, IS117-003, Fall 2026 -> */

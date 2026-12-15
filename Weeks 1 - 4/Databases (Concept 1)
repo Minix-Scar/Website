@@ -1,0 +1,33 @@
+a = 10
+b = 3.0
+
+# addResult = a + b
+# print(addResult)
+
+# subResult = a - b
+# print(subResult)
+
+# mulResult = a * b
+# print(mulResult)
+
+# intDivision = a//b
+# print("Int Division", intDivision)
+
+# floatDivision = a / b
+# print("Float Division, floatDivision")
+
+# modResults = a % b
+# print("Mod Results", modResults)
+
+
+# name = "Cucu"
+# house = "Backrooms"
+# print(name + " " + house)
+
+
+# num1 = int(float(input("Enter a number:")))
+# print(int(num1) + 10.0)
+
+name = input("Name Bro")
+age = input("Age Bro:")
+print("Bro, "+ name + ". You'll be"+ str(age+1) + " yrs in a yr")
